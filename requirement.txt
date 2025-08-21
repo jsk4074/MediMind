@@ -1,0 +1,27 @@
+# Core
+fastapi==0.110.0
+uvicorn[standard]==0.29.0
+starlette==0.37.2
+requests==2.31.0
+
+# Data processing
+pandas==2.2.1
+pyarrow==15.0.2
+duckdb==0.10.0
+tqdm==4.66.2
+
+# Vector search
+faiss-cpu==1.7.4
+# OR, if you have GPUs and Faiss with CUDA is available in pip/conda, replace with:
+# faiss-gpu==1.7.4
+
+# Embeddings / LLM helpers
+sentence-transformers==2.7.0
+scikit-learn==1.4.1
+
+# Optional (if you want to use LangChain for RAG wrappers)
+langchain==0.1.16
+langchain-community==0.0.32
+
+# Misc
+python-dotenv==1.0.1
